@@ -1,0 +1,9 @@
+export default function Dashboard({cases,onNew,onList,loading}) {
+ const counts=[['Total de rescates',cases.length,'total'],['En tratamiento',cases.filter(x=>x.estado==='En Tratamiento').length,'treatment'],['En adopción',cases.filter(x=>x.estado==='En Adopción').length,'adoption'],['Adoptados',cases.filter(x=>x.estado==='Adoptado').length,'adopted']]
+ const urgent=cases.filter(x=>x.urgencia==='Alta')
+ return <><div className="intro"><div><p className="eyebrow">GESTIÓN DE RESCATES</p><h1>Panel general</h1><p>Supervisa los expedientes registrados y el avance de su atención.</p></div><button className="primary" onClick={onNew}>＋ Registrar rescate</button></div>
+ <div className="stats">{counts.map(([label,value,key])=><article key={key} className={'stat '+key}><span>{label}</span><strong>{loading?'…':value}</strong><small>Expedientes</small></article>)}</div>
+ <section className="panel"><div className="panel-head"><div><h2>Casos de urgencia alta</h2><p>Prioriza el seguimiento de estos reportes.</p></div><button className="secondary" onClick={onList}>Ver todos</button></div>
+ {loading?<p role="status">Cargando expedientes…</p>:urgent.length?<div className="summary-list">{urgent.slice(0,5).map(r=><article key={r.id}><div><strong>{r.titulo}</strong><p>{r.categoria} · {r.estado}</p></div><span className="badge alta">Alta</span></article>)}</div>:<div className="empty">No existen casos de urgencia alta.</div>}</section>
+ <section className="panel"><h2>Distribución por categoría</h2><div className="distribution">{['Perro','Gato','Silvestre'].map(c=>{const n=cases.filter(r=>r.categoria===c).length;return <div key={c}><div><span>{c}</span><strong>{n}</strong></div><div className="bar"><span style={{width:cases.length?(n/cases.length*100)+'%':'0%'}}/></div></div>})}</div></section></>
+}
