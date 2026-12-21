@@ -1,0 +1,149 @@
+GET /health
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline'
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+Content-Type: application/json; charset=utf-8
+Content-Length: 54
+ETag: W/"36-ugGSp0ew7uq4Q++2QcTQWSt8ky0"
+Date: Sun, 20 Dec 2026 04:06:27 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"estado":"OK","base_de_datos":"PostgreSQL conectada"}
+POST /rescates
+HTTP/1.1 201 Created
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline'
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+Location: /rescates/1
+Content-Type: application/json; charset=utf-8
+Content-Length: 245
+ETag: W/"f5-uHSxtuWJRo3ILI/XIOt+MmfldF4"
+Date: Sun, 20 Dec 2026 04:06:27 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":1,"titulo":"Cachorro encontrado en Puyo","descripcion":"Ejemplo ficticio para verificar la API.","categoria":"Perro","urgencia":"Alta","estado":"Rescatado","creado_en":"2026-12-20T04:06:27.970Z","actualizado_en":"2026-12-20T04:06:27.970Z"}
+GET /rescates
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline'
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+Content-Type: application/json; charset=utf-8
+Content-Length: 247
+ETag: W/"f7-gYATC1XmLp3NQPGCdzL/HFGFyqg"
+Date: Sun, 20 Dec 2026 04:06:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+[{"id":1,"titulo":"Cachorro encontrado en Puyo","descripcion":"Ejemplo ficticio para verificar la API.","categoria":"Perro","urgencia":"Alta","estado":"Rescatado","creado_en":"2026-12-20T04:06:27.970Z","actualizado_en":"2026-12-20T04:06:27.970Z"}]
+GET /rescates/1
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline'
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+Content-Type: application/json; charset=utf-8
+Content-Length: 245
+ETag: W/"f5-uHSxtuWJRo3ILI/XIOt+MmfldF4"
+Date: Sun, 20 Dec 2026 04:06:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":1,"titulo":"Cachorro encontrado en Puyo","descripcion":"Ejemplo ficticio para verificar la API.","categoria":"Perro","urgencia":"Alta","estado":"Rescatado","creado_en":"2026-12-20T04:06:27.970Z","actualizado_en":"2026-12-20T04:06:27.970Z"}
+PUT /rescates/1
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline'
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+Content-Type: application/json; charset=utf-8
+Content-Length: 250
+ETag: W/"fa-vvx8KJOWGZDx+mO1UlKbXywVkDs"
+Date: Sun, 20 Dec 2026 04:06:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":1,"titulo":"Cachorro encontrado en Puyo","descripcion":"Ejemplo ficticio para verificar la API.","categoria":"Perro","urgencia":"Alta","estado":"En Tratamiento","creado_en":"2026-12-20T04:06:27.970Z","actualizado_en":"2026-12-20T04:06:28.121Z"}
+DELETE /rescates/1
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline'
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+Content-Type: application/json; charset=utf-8
+Content-Length: 38
+ETag: W/"26-kDxR/ItGbisnjiMXfmQ1Et/q4oA"
+Date: Sun, 20 Dec 2026 04:06:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"mensaje":"Rescate eliminado","id":1}
+GET /rescates/1 (debe devolver 404)
+HTTP/1.1 404 Not Found
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline'
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+Content-Type: application/json; charset=utf-8
+Content-Length: 34
+ETag: W/"22-gJFzkIQUtPJ/iefUJBuN5IF+OUE"
+Date: Sun, 20 Dec 2026 04:06:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"Rescate no encontrado."}
+{"mensaje":"Sesión cerrada"}

@@ -1,0 +1,29 @@
+
+> huella-backend@1.0.0 test
+> node --test
+
+▶ API REST PostgreSQL: CRUD, validación, autenticación y persistencia
+  ✔ GET /health 200 (57.497141ms)
+  ✔ Acceso sin token 401 (10.55293ms)
+  ✔ Login incorrecto 401 (98.147057ms)
+  ✔ Login 200 (61.286028ms)
+  ✔ POST /rescates 201 (10.191532ms)
+  ✔ GET /rescates 200 (6.079107ms)
+  ✔ GET /rescates/:id 200 (8.832923ms)
+  ✔ PUT /rescates/:id 200 (3.951262ms)
+  ✔ POST categoría inválida 400 (5.58711ms)
+  ✔ PUT campo desconocido 400 (9.817674ms)
+  ✔ GET ID inválido 400 (6.080792ms)
+  ✔ GET ID inexistente 404 (3.399463ms)
+  ✔ DELETE /rescates/:id 200 (6.919735ms)
+  ✔ GET después de DELETE 404 (5.166882ms)
+  ✔ Datos persistentes tras reiniciar la conexión (352.928803ms)
+✔ API REST PostgreSQL: CRUD, validación, autenticación y persistencia (6650.178952ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7377.781482
