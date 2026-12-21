@@ -1,0 +1,1 @@
+Panel HTML/CSS/JS de verificación local para la Actividad 8 (no es la SPA, integración ni despliegue de la Actividad 9). Si el repositorio contiene el frontend anterior, preserve sus archivos y coloque este panel en una carpeta separada, ajustando la ruta estática en backend/src/app.js.
